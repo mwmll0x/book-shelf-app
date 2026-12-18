@@ -1,0 +1,510 @@
+/* ================= Общие настройки ================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", Arial, sans-serif;
+    color: #1C1C1A;
+    background: #F6F5F1;
+}
+
+a {
+    color: #2E5E4E;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* ================= Шапка (после входа) ================= */
+.site-header {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E4E2DC;
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1C1C1A;
+    text-decoration: none;
+}
+
+.logo:hover {
+    text-decoration: none;
+}
+
+.logo-center {
+    justify-content: center;
+    font-size: 20px;
+}
+
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 15px;
+}
+
+.user-name {
+    color: #5F5E58;
+}
+
+.link-button {
+    padding: 8px 4px;
+    border: none;
+    background: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    color: #2E5E4E;
+    cursor: pointer;
+}
+
+.link-button:hover {
+    text-decoration: underline;
+}
+
+/* ================= Страницы входа и регистрации ================= */
+.wrapper {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 60px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card {
+    background: #FFFFFF;
+    border: 1px solid #E4E2DC;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.card h1 {
+    font-size: 26px;
+}
+
+.subtitle {
+    margin: 6px 0 0;
+    color: #5F5E58;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.bottom-text {
+    margin: 0;
+    text-align: center;
+    font-size: 15px;
+    color: #5F5E58;
+}
+
+/* ================= Формы ================= */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+input, select, textarea {
+    padding: 0 14px;
+    border: 1px solid #D9D6CE;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #1C1C1A;
+    background: #FFFFFF;
+}
+
+input, select {
+    height: 44px;
+}
+
+textarea {
+    padding: 12px 14px;
+    line-height: 1.5;
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2E5E4E;
+    box-shadow: 0 0 0 3px rgba(46, 94, 78, 0.15);
+}
+
+/* ================= Кнопки ================= */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 10px;
+    background: #2E5E4E;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: #1E4236;
+    text-decoration: none;
+}
+
+.button.secondary {
+    background: #FFFFFF;
+    color: #1C1C1A;
+    border: 1px solid #D9D6CE;
+}
+
+.button.secondary:hover {
+    background: #F1EFE8;
+}
+
+.delete-button {
+    min-height: 44px;
+    padding: 0 16px;
+    border: none;
+    background: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    color: #A3302A;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    text-decoration: underline;
+}
+
+/* ================= Сообщения ================= */
+.message {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.message.error {
+    color: #A3302A;
+}
+
+.message.success {
+    color: #2E5E4E;
+}
+
+/* ================= Страницы с книгами ================= */
+.page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.page.narrow {
+    max-width: 640px;
+}
+
+.page-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.back-link {
+    align-self: flex-start;
+    font-size: 15px;
+}
+
+/* Фильтры по статусу */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tab {
+    padding: 11px 18px;
+    border: 1px solid #D9D6CE;
+    border-radius: 999px;
+    background: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1C1C1A;
+}
+
+.tab:hover {
+    border-color: #2E5E4E;
+    text-decoration: none;
+}
+
+.tab.active {
+    background: #1C1C1A;
+    border-color: #1C1C1A;
+    color: #FFFFFF;
+}
+
+/* Таблица книг */
+.table-wrap {
+    background: #FFFFFF;
+    border: 1px solid #E4E2DC;
+    border-radius: 14px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+th {
+    padding: 14px 20px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 500;
+    color: #5F5E58;
+    border-bottom: 1px solid #E4E2DC;
+}
+
+td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #EFEDE8;
+}
+
+tbody tr:hover td {
+    background: #FAF9F6;
+}
+
+.muted {
+    color: #5F5E58;
+}
+
+.stars {
+    color: #8A6100;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.actions {
+    text-align: right;
+}
+
+.empty {
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+    color: #5F5E58;
+}
+
+/* Цветные метки статуса */
+.pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.pill-want {
+    background: #EEEDE8;
+    color: #4A4944;
+}
+
+.pill-reading {
+    background: #E3ECF7;
+    color: #1F4E85;
+}
+
+.pill-done {
+    background: #E2EFE7;
+    color: #23573F;
+}
+
+/* Форма книги */
+.form-card {
+    padding: 28px;
+}
+
+.two-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* ================= Всплывающая подсказка ================= */
+.tooltip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border: 1px solid #5F5E58;
+    border-radius: 50%;
+    font-size: 13px;
+    color: #5F5E58;
+    cursor: help;
+}
+
+.tooltip-text {
+    position: absolute;
+    bottom: 140%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 190px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #1C1C1A;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 1.4;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s;
+    pointer-events: none;
+}
+
+.tooltip:hover .tooltip-text,
+.tooltip:focus .tooltip-text {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ================= Поле редактирования абзаца (script.js) ================= */
+.edit-field {
+    width: 100%;
+    min-height: 70px;
+    margin: 6px 0 0;
+    padding: 8px 10px;
+    border: 1px solid #2E5E4E;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #1C1C1A;
+    resize: vertical;
+}
+
+.edit-field:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(46, 94, 78, 0.15);
+}
+
+.editable {
+    cursor: text;
+}
+
+.editable:hover {
+    background: #F1EFE8;
+    border-radius: 6px;
+}
+
+/* ================= Адаптивность ================= */
+@media (max-width: 768px) {
+    .page {
+        padding: 24px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .two-cols {
+        grid-template-columns: 1fr;
+    }
+    .card {
+        padding: 24px 20px;
+    }
+    .form-buttons .button {
+        flex: 1 1 100%;
+    }
+    .header-inner {
+        padding: 12px 16px;
+    }
+}
+
+/* ================= Добавки для страниц, которые работают через JS ================= */
+[hidden] {
+    display: none !important;
+}
+
+button.tab {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.title-cell {
+    font-weight: 600;
+}
+
+/* Выбор жанров на странице книги */
+.genre-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+.genre-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 400;
+    cursor: pointer;
+}
+.genre-option input {
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    margin: 0;
+}

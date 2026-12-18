@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои книги — Книжная полка</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="books.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E5E4E"
+                     stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"></path>
+                    <path d="M19 19v3H6.5"></path>
+                </svg>
+                <span>Книжная полка</span>
+            </a>
+            <div class="user-box">
+                <span class="user-name" id="user-name"></span>
+                <button type="button" class="link-button" id="logout-button">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="page-head">
+            <h1>Мои книги</h1>
+            <a href="book.html" class="button">+ Добавить книгу</a>
+        </div>
+
+        <!-- Фильтры по статусу. Цифры подставляет books.js -->
+        <div class="tabs">
+            <button type="button" class="tab active" data-status="all">Все · <span class="count">0</span></button>
+            <button type="button" class="tab" data-status="want">Хочу прочитать · <span class="count">0</span></button>
+            <button type="button" class="tab" data-status="reading">Читаю · <span class="count">0</span></button>
+            <button type="button" class="tab" data-status="done">Прочитано · <span class="count">0</span></button>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Название</th>
+                        <th>Автор</th>
+                        <th>Жанры</th>
+                        <th>Статус</th>
+                        <th>Оценка</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <!-- Строки таблицы добавляет books.js -->
+                <tbody id="books-body"></tbody>
+            </table>
+            <p class="empty" id="empty" hidden>Здесь пока пусто — добавьте первую книгу.</p>
+        </div>
+    </main>
+    <script src="../js/config.js"></script>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/books.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новая книга — Книжная полка</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="books.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E5E4E"
+                     stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"></path>
+                    <path d="M19 19v3H6.5"></path>
+                </svg>
+                <span>Книжная полка</span>
+            </a>
+            <div class="user-box">
+                <span class="user-name" id="user-name"></span>
+                <button type="button" class="link-button" id="logout-button">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page narrow">
+        <a href="books.html" class="back-link">← Мои книги</a>
+        <h1 id="page-title">Новая книга</h1>
+
+        <form class="card form-card" id="book-form" method="post">
+            <div class="field">
+                <label for="title">Название</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+
+            <div class="field">
+                <label for="author">Автор</label>
+                <input type="text" id="author" name="author" required>
+            </div>
+
+            <div class="two-cols">
+                <div class="field">
+                    <label for="status">Статус</label>
+                    <select id="status" name="status">
+                        <option value="want">Хочу прочитать</option>
+                        <option value="reading">Читаю</option>
+                        <option value="done">Прочитано</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="rating">
+                        Оценка
+                        <span class="tooltip" tabindex="0">?
+                            <span class="tooltip-text">Ваша личная оценка от 1 до 5</span>
+                        </span>
+                    </label>
+                    <select id="rating" name="rating">
+                        <option value="">Без оценки</option>
+                        <option value="5">★★★★★ — 5</option>
+                        <option value="4">★★★★☆ — 4</option>
+                        <option value="3">★★★☆☆ — 3</option>
+                        <option value="2">★★☆☆☆ — 2</option>
+                        <option value="1">★☆☆☆☆ — 1</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Жанры</label>
+                <!-- Флажки жанров добавляет book.js (список приходит с сервера) -->
+                <div class="genre-list" id="genre-list"></div>
+            </div>
+
+            <div class="field">
+                <label for="note">Заметка</label>
+                <textarea id="note" name="note" rows="4"></textarea>
+            </div>
+
+            <p class="message" id="message"></p>
+
+            <div class="form-buttons">
+                <button type="submit" class="button">Сохранить</button>
+                <a href="books.html" class="button secondary">Отмена</a>
+            </div>
+        </form>
+
+        <!-- Кнопка видна только при редактировании (её показывает book.js) -->
+        <button type="button" class="delete-button" id="delete-button" hidden>Удалить книгу</button>
+    </main>
+    <script src="../js/config.js"></script>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/book.js"></script>
+</body>
+</html>
